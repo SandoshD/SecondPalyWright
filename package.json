@@ -1,0 +1,22 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "noraml": "npx playwright test tests/ExcelTest.spec.ts",
+    "specific":"npx playwright test tests/FixtureTest.spec.ts --headed --config customplaywright.config.ts --project=chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "allure-playwright": "^3.5.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
